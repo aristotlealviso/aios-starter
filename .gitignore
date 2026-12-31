@@ -1,0 +1,14 @@
+.DS_Store
+.env
+.env.*
+*.key
+*.pem
+secrets/
+node_modules/
+__pycache__/
+venv/
+
+# Your real shared files stay local until you decide otherwise.
+# Remove these two lines if your repository is private and you want them tracked.
+shared/brand.md
+shared/connections.md
