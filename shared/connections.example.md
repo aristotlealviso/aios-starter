@@ -9,7 +9,7 @@ Do not write secrets in this file. Record where a credential is kept, never the 
 | Notion | Project status and the agent log | Notion connector | Managed by the connector | {YYYY-MM-DD} |
 | Email | Reading and drafting; never sending without a yes | Mail connector | Managed by the connector | {YYYY-MM-DD} |
 | Website host | Deploying the shop's site | `git push` to the site's repository | Host account, owner signs in | {YYYY-MM-DD} |
-| Image tool | Product photos for posts | API script in `shared/scripts/` | Environment variable set outside the repository | {YYYY-MM-DD} |
+| Image tool | Product photos for posts | API script you keep in a `shared/scripts/` folder (create it when you need one) | Environment variable set outside the repository | {YYYY-MM-DD} |
 
 ## Rules
 

@@ -12,9 +12,9 @@ It needs a Notion connector (or MCP server) that can query a database, create a 
 
 ## Set this up once
 
-Create a Notion database called anything you like (for example "Agent Log") with the properties under "Fields", and connect it to your Notion integration. Then fill in the values below. Until you do, the skill stops and tells the owner it is not set up.
+Create a Notion database called anything you like (for example "Work Log") with the properties under "Fields", and connect it to your Notion integration. Then fill in the values below. Until you do, the skill stops and tells the owner it is not set up.
 
-- Agent Log database: `YOUR_AGENT_LOG_DATABASE_ID`
+- Work log database: `YOUR_WORK_LOG_DATABASE_ID`
 - Projects database (optional): `YOUR_PROJECTS_DATABASE_ID`
 - Agent name written on each row: `YOUR_AGENT_NAME` (for example "Claude Code, laptop")
 
@@ -60,7 +60,7 @@ If the work fits no row, leave Project empty. Never create a Projects row from t
 1. **Privacy gate.** Decide whether this work may be logged at all, and at what level of detail. See Privacy.
 2. **Draft the row** from the session: what changed, where it lives, who is next. Use the owner's own words where they gave them.
 3. **Look for today's row on the same task.** Query the log for rows where `Date` is today and `Agent` is this agent. If one covers the same piece of work, update that row. One row per task, not one per step.
-4. **Write it.** Create the page in the Agent Log database, or update the existing row.
+4. **Write it.** Create the page in the Work log database, or update the existing row.
 5. **Update the project** only if its status or open items really changed.
 6. **Read it back.** Fetch the row you wrote and quote its Entry and Next step in your reply, with the link.
 
